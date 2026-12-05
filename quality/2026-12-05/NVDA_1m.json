@@ -1,0 +1,11 @@
+{
+  "symbol": "NVDA",
+  "interval": "1m",
+  "rows": 1950,
+  "duplicates": 0,
+  "gaps": [],
+  "bad_ticks": [
+    "2026-11-30T20:50:00+00:00"
+  ],
+  "bad_days": []
+}
